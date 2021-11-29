@@ -1,0 +1,5 @@
+spring-boot-starter-rocketmq的非官方版本
+使用maven发布方式
+包含app测试app
+autoconfigure核心配置类库
+rocketmq-spring-boot-starter包装库
